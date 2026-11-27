@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
-  <head><title>Data Science and ML Engineering Blogs</title><dateCreated>2026-11-20</dateCreated><ownerName>effectsize.io</ownerName></head>
+  <head><title>Data Science and ML Engineering Blogs</title><dateCreated>2026-11-27</dateCreated><ownerName>effectsize.io</ownerName></head>
   <body>
     <outline text="AI / ML" title="AI / ML">
       <outline type="rss" text="AIRI" title="AIRI" xmlUrl="https://habr.com/ru/rss/companies/airi/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/airi/articles/"/>
@@ -15,6 +15,7 @@
       <outline type="rss" text="Kognic (ex-Annotell)" title="Kognic (ex-Annotell)" xmlUrl="https://www.kognic.com/articles/rss.xml" htmlUrl="https://www.kognic.com/articles"/>
       <outline type="rss" text="Microsoft Research" title="Microsoft Research" xmlUrl="https://www.microsoft.com/en-us/research/feed/" htmlUrl="https://www.microsoft.com/en-us/research/blog/"/>
       <outline type="rss" text="MWS AI" title="MWS AI" xmlUrl="https://habr.com/ru/rss/companies/mts_ai/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/mts_ai/articles/"/>
+      <outline type="rss" text="Open Data Science" title="Open Data Science" xmlUrl="https://habr.com/ru/rss/companies/ods/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/ods/articles/"/>
       <outline type="rss" text="OpenMined" title="OpenMined" xmlUrl="https://openmined.org/rss.xml" htmlUrl="https://openmined.org/blog/"/>
       <outline type="rss" text="Paperspace" title="Paperspace" xmlUrl="https://blog.paperspace.com/rss/" htmlUrl="https://blog.paperspace.com/"/>
       <outline type="rss" text="Roboflow" title="Roboflow" xmlUrl="https://roboflow.com/blog/rss" htmlUrl="https://roboflow.com/blog"/>
@@ -31,9 +32,12 @@
     <outline text="Banking" title="Banking">
       <outline type="rss" text="Alfa-Bank" title="Alfa-Bank" xmlUrl="https://habr.com/ru/rss/companies/alfa/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/alfa/articles/"/>
       <outline type="rss" text="Gazprombank" title="Gazprombank" xmlUrl="https://habr.com/ru/rss/companies/gazprombank/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/gazprombank/articles/"/>
+      <outline type="rss" text="Nubank" title="Nubank" xmlUrl="https://building.nu.com/feed/" htmlUrl="https://building.nu.com/"/>
+      <outline type="rss" text="Ozon Bank" title="Ozon Bank" xmlUrl="https://habr.com/ru/rss/companies/ozonbank/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/ozonbank/articles/"/>
       <outline type="rss" text="RSHB Digital" title="RSHB Digital" xmlUrl="https://habr.com/ru/rss/companies/rshb/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/rshb/articles/"/>
       <outline type="rss" text="Sber" title="Sber" xmlUrl="https://habr.com/ru/rss/companies/sberbank/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/sberbank/articles/"/>
       <outline type="rss" text="T-Bank" title="T-Bank" xmlUrl="https://habr.com/ru/rss/companies/tbank/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/tbank/articles/"/>
+      <outline type="rss" text="Tochka Bank" title="Tochka Bank" xmlUrl="https://habr.com/ru/rss/companies/tochka/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/tochka/articles/"/>
       <outline type="rss" text="VTB" title="VTB" xmlUrl="https://habr.com/ru/rss/companies/vtb/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/vtb/articles/"/>
     </outline>
     <outline text="Classifieds" title="Classifieds">
@@ -59,6 +63,7 @@
       <outline type="rss" text="bitExpert" title="bitExpert" xmlUrl="https://blog.bitexpert.de/blog/rss.xml" htmlUrl="https://blog.bitexpert.de/"/>
       <outline type="rss" text="Codeminer42" title="Codeminer42" xmlUrl="https://blog.codeminer42.com/feed/" htmlUrl="https://blog.codeminer42.com/"/>
       <outline type="rss" text="Evil Martians" title="Evil Martians" xmlUrl="https://evilmartians.com/chronicles.atom" htmlUrl="https://evilmartians.com/chronicles/"/>
+      <outline type="rss" text="Glowbyte" title="Glowbyte" xmlUrl="https://habr.com/ru/rss/companies/glowbyte/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/glowbyte/articles/"/>
       <outline type="rss" text="Hashrocket" title="Hashrocket" xmlUrl="https://hashrocket.com/blog/posts.rss" htmlUrl="https://hashrocket.com/blog"/>
       <outline type="rss" text="Lerner Consulting Blog" title="Lerner Consulting Blog" xmlUrl="https://lernerpython.com/feed/" htmlUrl="https://lernerpython.com/blog/"/>
       <outline type="rss" text="Novoda" title="Novoda" xmlUrl="https://novoda.com/blog/feed/" htmlUrl="https://novoda.com/blog/"/>
@@ -89,9 +94,13 @@
     </outline>
     <outline text="E-commerce" title="E-commerce">
       <outline type="rss" text="Ebay" title="Ebay" xmlUrl="https://www.ebayinc.com/stories/news/rss/" htmlUrl="https://innovation.ebayinc.com/stories/"/>
+      <outline type="rss" text="ecom.tech (Samokat)" title="ecom.tech (Samokat)" xmlUrl="https://habr.com/ru/rss/companies/ecom_tech/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/ecom_tech/articles/"/>
       <outline type="rss" text="Harry's" title="Harry's" xmlUrl="https://medium.com/feed/harrys-engineering" htmlUrl="http://engineering.harrys.com/"/>
       <outline type="rss" text="Kogan.com" title="Kogan.com" xmlUrl="https://devblog.kogan.com/blog?format=rss" htmlUrl="https://devblog.kogan.com/"/>
+      <outline type="rss" text="Kuper" title="Kuper" xmlUrl="https://habr.com/ru/rss/companies/kuper/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/kuper/articles/"/>
+      <outline type="rss" text="Lamoda Tech" title="Lamoda Tech" xmlUrl="https://habr.com/ru/rss/companies/lamoda/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/lamoda/articles/"/>
       <outline type="rss" text="Otto" title="Otto" xmlUrl="https://www.otto.de/jobs/de/blogs/techblog/rss/" htmlUrl="https://www.otto.de/jobs/de/blogs/techblog/"/>
+      <outline type="rss" text="Ozon Tech" title="Ozon Tech" xmlUrl="https://habr.com/ru/rss/companies/ozontech/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/ozontech/articles/"/>
       <outline type="rss" text="Shopify" title="Shopify" xmlUrl="https://shopify.engineering/blog.atom" htmlUrl="https://shopify.engineering/"/>
       <outline type="rss" text="Target" title="Target" xmlUrl="https://target.github.io/feed.xml" htmlUrl="https://target.github.io/"/>
       <outline type="rss" text="Wayfair" title="Wayfair" xmlUrl="https://www.aboutwayfair.com/careers/tech-blog.rss" htmlUrl="https://www.aboutwayfair.com/careers/tech-blog"/>
@@ -108,16 +117,20 @@
     </outline>
     <outline text="Fintech" title="Fintech">
       <outline type="rss" text="Feedzai" title="Feedzai" xmlUrl="https://medium.com/feed/feedzaitech" htmlUrl="https://medium.com/feedzaitech"/>
+      <outline type="rss" text="Garage Eight" title="Garage Eight" xmlUrl="https://habr.com/ru/rss/companies/garage8/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/garage8/articles/"/>
       <outline type="rss" text="GoCardless" title="GoCardless" xmlUrl="https://gocardless.com/content-platform/rss/resources.xml" htmlUrl="https://gocardless.com/resources"/>
       <outline type="rss" text="Jane Street" title="Jane Street" xmlUrl="https://blog.janestreet.com/feed.xml" htmlUrl="https://blog.janestreet.com/"/>
       <outline type="rss" text="Paypal" title="Paypal" xmlUrl="https://medium.com/feed/paypal-tech" htmlUrl="https://www.paypal-engineering.com/"/>
       <outline type="rss" text="Ramp" title="Ramp" xmlUrl="https://engineering.ramp.com/feed.xml" htmlUrl="https://engineering.ramp.com/"/>
+      <outline type="rss" text="Sravni" title="Sravni" xmlUrl="https://habr.com/ru/rss/companies/sravni/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/sravni/articles/"/>
       <outline type="rss" text="Stripe" title="Stripe" xmlUrl="https://stripe.com/blog/feed.rss" htmlUrl="https://stripe.com/blog"/>
       <outline type="rss" text="Two Sigma" title="Two Sigma" xmlUrl="https://www.twosigma.com/feed/" htmlUrl="https://www.twosigma.com/topic/engineering/"/>
       <outline type="rss" text="Wealthfront" title="Wealthfront" xmlUrl="https://eng.wealthfront.com/feed/" htmlUrl="https://eng.wealthfront.com/"/>
+      <outline type="rss" text="YooMoney" title="YooMoney" xmlUrl="https://habr.com/ru/rss/companies/yoomoney/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/yoomoney/articles/"/>
     </outline>
     <outline text="Food delivery" title="Food delivery">
       <outline type="rss" text="Deliveroo" title="Deliveroo" xmlUrl="https://deliveroo.engineering/feed.xml" htmlUrl="https://deliveroo.engineering/"/>
+      <outline type="rss" text="Delivery Club Tech" title="Delivery Club Tech" xmlUrl="https://habr.com/ru/rss/companies/deliveryclub/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/deliveryclub/articles/"/>
       <outline type="rss" text="Grofers" title="Grofers" xmlUrl="https://lambda.blinkit.com/feed" htmlUrl="https://lambda.grofers.com/"/>
       <outline type="rss" text="Instacart" title="Instacart" xmlUrl="https://tech.instacart.com/feed" htmlUrl="https://tech.instacart.com/"/>
       <outline type="rss" text="Just Eat" title="Just Eat" xmlUrl="https://medium.com/feed/justeattakeaway-tech" htmlUrl="https://medium.com/justeattakeaway-tech"/>
@@ -141,6 +154,7 @@
     </outline>
     <outline text="HR tech" title="HR tech">
       <outline type="rss" text="eFounders" title="eFounders" xmlUrl="https://medium.com/feed/unexpected-token" htmlUrl="https://medium.com/unexpected-token"/>
+      <outline type="rss" text="hh.ru" title="hh.ru" xmlUrl="https://habr.com/ru/rss/companies/hh/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/hh/articles/"/>
       <outline type="rss" text="Indeed" title="Indeed" xmlUrl="https://engineering.indeedblog.com/feed/" htmlUrl="https://engineering.indeedblog.com/blog/"/>
       <outline type="rss" text="JobTeaser" title="JobTeaser" xmlUrl="https://medium.com/feed/jobteaser-dev-team" htmlUrl="https://medium.com/jobteaser-dev-team/"/>
       <outline type="rss" text="XING" title="XING" xmlUrl="https://tech.new-work.se/feed" htmlUrl="https://tech.xing.com/"/>
@@ -155,6 +169,11 @@
     </outline>
     <outline text="Manufacturing" title="Manufacturing">
       <outline type="rss" text="EVRAZ" title="EVRAZ" xmlUrl="https://habr.com/ru/rss/companies/evraz/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/evraz/articles/"/>
+      <outline type="rss" text="Gazprom Neft" title="Gazprom Neft" xmlUrl="https://habr.com/ru/rss/companies/gazpromneft/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/gazpromneft/articles/"/>
+      <outline type="rss" text="NLMK IT" title="NLMK IT" xmlUrl="https://habr.com/ru/rss/companies/nlmk/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/nlmk/articles/"/>
+      <outline type="rss" text="Nornickel" title="Nornickel" xmlUrl="https://habr.com/ru/rss/companies/nornickel/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/nornickel/articles/"/>
+      <outline type="rss" text="Severstal" title="Severstal" xmlUrl="https://habr.com/ru/rss/companies/severstal/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/severstal/articles/"/>
+      <outline type="rss" text="SIBUR Digital" title="SIBUR Digital" xmlUrl="https://habr.com/ru/rss/companies/sibur_official/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/sibur_official/articles/"/>
     </outline>
     <outline text="Marketplace" title="Marketplace">
       <outline type="rss" text="Airbnb" title="Airbnb" xmlUrl="https://medium.com/feed/airbnb-engineering" htmlUrl="https://medium.com/airbnb-engineering"/>
@@ -178,9 +197,11 @@
       <outline type="rss" text="Zvuk" title="Zvuk" xmlUrl="https://habr.com/ru/rss/companies/zvuk/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/zvuk/articles/"/>
     </outline>
     <outline text="Mobility" title="Mobility">
+      <outline type="rss" text="CDEK" title="CDEK" xmlUrl="https://habr.com/ru/rss/companies/cdek_blog/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/cdek_blog/articles/"/>
       <outline type="rss" text="Citydrive" title="Citydrive" xmlUrl="https://habr.com/ru/rss/companies/citydrive/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/citydrive/articles/"/>
       <outline type="rss" text="Citymobil" title="Citymobil" xmlUrl="https://habr.com/ru/rss/companies/citymobil/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/citymobil/articles/"/>
       <outline type="rss" text="Lyft" title="Lyft" xmlUrl="https://eng.lyft.com/feed" htmlUrl="https://eng.lyft.com/"/>
+      <outline type="rss" text="PGK Digital" title="PGK Digital" xmlUrl="https://habr.com/ru/rss/companies/pgkdigital/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/pgkdigital/articles/"/>
       <outline type="rss" text="TrueCar" title="TrueCar" xmlUrl="https://medium.com/feed/driven-by-code" htmlUrl="https://www.drivenbycode.com/"/>
     </outline>
     <outline text="News media" title="News media">
@@ -310,7 +331,11 @@
       <outline type="rss" text="Joel Spolsky" title="Joel Spolsky" xmlUrl="https://www.joelonsoftware.com/feed/" htmlUrl="https://www.joelonsoftware.com/"/>
     </outline>
     <outline text="Retail" title="Retail">
+      <outline type="rss" text="Lemana Tech" title="Lemana Tech" xmlUrl="https://habr.com/ru/rss/companies/lemana_tech/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/lemana_tech/articles/"/>
+      <outline type="rss" text="Lenta Tech" title="Lenta Tech" xmlUrl="https://habr.com/ru/rss/companies/lentatech/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/lentatech/articles/"/>
+      <outline type="rss" text="M.Video-Eldorado" title="M.Video-Eldorado" xmlUrl="https://habr.com/ru/rss/companies/mvideo/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/mvideo/articles/"/>
       <outline type="rss" text="Magnit Tech" title="Magnit Tech" xmlUrl="https://habr.com/ru/rss/companies/magnit/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/magnit/articles/"/>
+      <outline type="rss" text="VkusVill" title="VkusVill" xmlUrl="https://habr.com/ru/rss/companies/vkusvill/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/vkusvill/articles/"/>
       <outline type="rss" text="X5 Tech" title="X5 Tech" xmlUrl="https://habr.com/ru/rss/companies/X5Tech/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/X5Tech/articles/"/>
     </outline>
     <outline text="SaaS B2B" title="SaaS B2B">
@@ -385,6 +410,7 @@
       <outline type="rss" text="Expedia" title="Expedia" xmlUrl="https://medium.com/feed/expedia-group-tech" htmlUrl="https://medium.com/expedia-group-tech"/>
       <outline type="rss" text="Skyscanner" title="Skyscanner" xmlUrl="https://medium.com/feed/@SkyscannerEng" htmlUrl="http://codevoyagers.com/"/>
       <outline type="rss" text="Trivago" title="Trivago" xmlUrl="https://tech.trivago.com/rss.xml" htmlUrl="https://tech.trivago.com/"/>
+      <outline type="rss" text="Tutu" title="Tutu" xmlUrl="https://habr.com/ru/rss/companies/tuturu/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/tuturu/articles/"/>
     </outline>
     <outline text="Universities and labs" title="Universities and labs">
       <outline type="rss" text="Berkeley AI Research (BAIR)" title="Berkeley AI Research (BAIR)" xmlUrl="https://bair.berkeley.edu/blog/feed.xml" htmlUrl="https://bair.berkeley.edu/blog/"/>
