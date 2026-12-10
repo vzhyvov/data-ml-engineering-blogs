@@ -1,12 +1,14 @@
-# Data Science and ML Engineering Blogs, by Industry
+# Awesome Data Science and ML Engineering Blogs [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> Data, ML, analytics and experimentation engineering blogs, by industry.
 
 A curated list of engineering blogs from product companies that write about data, machine learning, analytics and experimentation, plus university labs, researchers and open-source projects.
 
-![blogs](https://img.shields.io/badge/blogs-620-6B4EE6) ![companies](https://img.shields.io/badge/companies-496-6B4EE6) ![updated](https://img.shields.io/badge/updated-2026--12--09-lightgrey) ![license](https://img.shields.io/badge/license-CC_BY_4.0-lightgrey)
+![blogs](https://img.shields.io/badge/blogs-620-6B4EE6) ![companies](https://img.shields.io/badge/companies-496-6B4EE6) ![updated](https://img.shields.io/badge/updated-2026--12--10-lightgrey) ![license](https://img.shields.io/badge/license-CC_BY_4.0-lightgrey)
 
 **Jump to:** [Most digested blogs](#most-digested-blogs) · [Fintech](#fintech) · [E-commerce](#e-commerce) · [Marketplace](#marketplace) · [Food delivery](#food-delivery) · [Social](#social) · [Researchers](researchers.md) · [OPML for your RSS reader](blogs.opml) · [CSV](blogs.csv)
 
-The best posts from these blogs are digested as case studies on **[effectsize.io](https://effectsize.io)** and are searchable from your AI agent over [MCP](https://effectsize.io/mcp/). The case-study list is in [data-science-case-studies](https://github.com/vzhyvov/data-science-case-studies).
+The best posts from these blogs are digested as case studies on **[effectsize.io](https://effectsize.io)** and are searchable from your AI agent over [MCP](https://effectsize.io/mcp/). The case-study list is in [awesome-data-science-case-studies](https://github.com/vzhyvov/awesome-data-science-case-studies).
 
 ## Contents
 
@@ -764,7 +766,7 @@ Blogs with the most case studies digested on effectsize.io — a good place to s
 
 ## Related
 
-- [data-science-case-studies](https://github.com/vzhyvov/data-science-case-studies) — case studies from these blogs, by topic and by company.
+- [awesome-data-science-case-studies](https://github.com/vzhyvov/awesome-data-science-case-studies) — case studies from these blogs, by topic and by company.
 - [effectsize.io/blogs](https://effectsize.io/blogs/) — filter these blogs by type, industry, topic and language.
 
 ## Contributing

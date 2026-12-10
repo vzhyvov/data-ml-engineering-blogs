@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
-  <head><title>Data Science and ML Engineering Blogs</title><dateCreated>2026-12-09</dateCreated><ownerName>effectsize.io</ownerName></head>
+  <head><title>Data Science and ML Engineering Blogs</title><dateCreated>2026-12-10</dateCreated><ownerName>effectsize.io</ownerName></head>
   <body>
     <outline text="AI / ML" title="AI / ML">
       <outline type="rss" text="AIRI" title="AIRI" xmlUrl="https://habr.com/ru/rss/companies/airi/articles/?fl=ru" htmlUrl="https://habr.com/ru/companies/airi/articles/"/>
